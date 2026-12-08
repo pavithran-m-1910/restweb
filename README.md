@@ -1072,11 +1072,10 @@ body {
 ```
 
 ## OUTPUT:
-<img width="1595" height="812" alt="Screenshot 2026-12-07 142056" src="https://github.com/user-attachments/assets/d752b3ef-36ec-4fe9-93d7-f20af3ad3a1e" />
-<img width="1602" height="826" alt="Screenshot 2026-12-07 142117" src="https://github.com/user-attachments/assets/a8c825b9-dddc-4b22-8e4d-d09b3c44b895" />
-<img width="1591" height="813" alt="Screenshot 2026-12-07 142136" src="https://github.com/user-attachments/assets/5175577c-6733-42d3-a04c-58bdca19647f" />
-<img width="1592" height="815" alt="Screenshot 2026-12-07 142204" src="https://github.com/user-attachments/assets/a72e50da-4613-4e64-961a-e6b6bf5e1809" />
-
+<img width="1600" height="764" alt="WhatsApp Image 2026-12-08 at 15 14 04" src="https://github.com/user-attachments/assets/db5afdd7-7618-4b6f-b069-5cce8a04e2a6" />
+<img width="1600" height="674" alt="WhatsApp Image 2026-12-08 at 15 14 11" src="https://github.com/user-attachments/assets/643c6753-538f-4385-8704-f5e76423b544" />
+<img width="1600" height="472" alt="WhatsApp Image 2026-12-08 at 15 14 12" src="https://github.com/user-attachments/assets/9ebdda4d-7565-48c4-9b63-8387402ea3ff" />
+<img width="1600" height="559" alt="WhatsApp Image 2026-12-08 at 15 14 15" src="https://github.com/user-attachments/assets/728ab906-6ce4-4c09-8e23-bacf14e34471" />
 
 
 
